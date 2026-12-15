@@ -32,27 +32,27 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-11 by Monetary Authority of Macao — 17 rates. Updated 2026-12-11.</summary>
+<summary>Table as text: published 2026-12-14 by Monetary Authority of Macao — 17 rates. Updated 2026-12-15.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | MOP | middle | 5.2459 |
-| CAD | MOP | middle | 5.6046 |
-| CHF | MOP | middle | 9.3385 |
-| CNY | MOP | middle | 1.2075 |
-| DKK | MOP | middle | 1.1628 |
-| EUR | MOP | middle | 8.6915 |
-| GBP | MOP | middle | 10.422 |
+| AUD | MOP | middle | 5.2629 |
+| CAD | MOP | middle | 5.6084 |
+| CHF | MOP | middle | 9.3418 |
+| CNY | MOP | middle | 1.2066 |
+| DKK | MOP | middle | 1.1635 |
+| EUR | MOP | middle | 8.6971 |
+| GBP | MOP | middle | 10.4158 |
 | HKD | MOP | middle | 1.03 |
-| JPY | MOP | middle | 0.049936 |
+| JPY | MOP | middle | 0.04996 |
 | KRW | MOP | middle | 0.0061 |
-| MYR | MOP | middle | 1.9372 |
-| NOK | MOP | middle | 0.8118 |
-| NZD | MOP | middle | 4.3205 |
-| SEK | MOP | middle | 0.7698 |
-| SGD | MOP | middle | 6.218 |
+| MYR | MOP | middle | 1.9295 |
+| NOK | MOP | middle | 0.8094 |
+| NZD | MOP | middle | 4.3415 |
+| SEK | MOP | middle | 0.7718 |
+| SGD | MOP | middle | 6.2193 |
 | TWD | MOP | middle | 0.2441 |
-| USD | MOP | middle | 8.0675 |
+| USD | MOP | middle | 8.0652 |
 
 </details>
 
